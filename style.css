@@ -31,5 +31,37 @@ body {
   gap: 2rem;
   width: clamp(48ch, 100vw, 78ch);
   max-width: 78ch;
+  font-family: var(--font-body);
+  line-height: 1.5rem;
+
+
+  .card__text--heading {
+    font-family: var(--font-heading);
+    color: var(--stone-900);
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+  }
+
+  .card__section {
+    .card__text--heading {
+      font-family: var(--font-heading);
+      color: var(--brown-800);
+      font-size: 2rem;
+    }
+  }
+
+  .card__aside {
+    background-color: var(--rose-50);
+    margin: 0 2rem;
+    padding: 2rem 2rem;
+
+    .card__text--heading {
+      margin-bottom: 1rem;
+      font-family: var(--font-body);
+      color: var(--rose-800);
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+  }
 
 }
