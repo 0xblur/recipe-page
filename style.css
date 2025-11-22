@@ -27,10 +27,9 @@ body {
 }
 
 .card {
-  display: flex;
-  flex-direction: column;
+  display: grid;
   gap: 2rem;
-  max-width: 74ch;
-  min-width: 48ch;
+  width: clamp(48ch, 100vw, 78ch);
+  max-width: 78ch;
 
 }
