@@ -26,7 +26,6 @@
 body {
   display: grid;
   place-items: center;
-  font-size: 1rem;
   background-color: var(--stone-100);
 }
 
