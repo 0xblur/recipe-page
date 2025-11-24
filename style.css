@@ -123,6 +123,19 @@ body {
 
   }
 
+  .card__banner {
+    margin-top: 2rem;
+
+    .card__text--heading {
+      margin-top: 2rem;
+    }
+
+    .card__image {
+      width: 100%;
+      border-radius: 15px;
+    }
+  }
+
   .card__table {
     text-align: left;
     table-layout: fixed;
