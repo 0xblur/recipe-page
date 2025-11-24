@@ -45,12 +45,34 @@ body {
     font-weight: 700;
   }
 
+  ul,
+  ol {
+    list-style-position: outside;
+  }
+
   ul li {
-    list-style-type: disc;
+    padding-left: 1rem;
+    margin-left: 1.5rem;
+
+    &::marker {
+      font-weight: 600;
+      color: var(--brown-800);
+    }
   }
 
   ol li {
     list-style-type: decimal;
+    padding-left: 1rem;
+    margin-left: 1.5rem;
+
+    &::marker {
+      font-weight: 700;
+      color: var(--brown-800);
+    }
+  }
+
+  &>* {
+    padding: 0 2rem;
   }
 
   .card__text--heading {
@@ -70,6 +92,10 @@ body {
     &:last-child {
       margin-bottom: 2rem;
     }
+
+    ul li {
+      list-style-type: square;
+    }
   }
 
   .card__aside {
@@ -83,6 +109,14 @@ body {
       color: var(--rose-800);
       font-size: 1.2rem;
       font-weight: 700;
+    }
+
+    ul li {
+      list-style-type: disc;
+
+      &::marker {
+        color: var(--rose-800);
+      }
     }
 
   }
