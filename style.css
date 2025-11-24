@@ -103,7 +103,7 @@ body {
   .card__aside {
     background-color: var(--rose-50);
     margin: 0 2rem;
-    padding: 2rem 2rem;
+    padding: 1.5rem 2rem;
 
     .card__text--heading {
       margin-bottom: 1rem;
