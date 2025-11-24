@@ -30,7 +30,10 @@ body {
   background-color: var(--stone-100);
 }
 
+
 .card {
+  container-name: card;
+  container-type: inline-size;
   display: grid;
   gap: 2rem;
   width: clamp(48ch, 100vw, 78ch);
