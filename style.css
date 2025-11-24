@@ -39,7 +39,9 @@ body {
   width: clamp(48ch, 100vw, 68ch);
   max-width: 68ch;
   font-family: var(--font-body);
+  background-color: var(--white);
   line-height: 1.5rem;
+  color: var(--stone-600);
 
   strong {
     font-weight: 700;
