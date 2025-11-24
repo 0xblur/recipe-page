@@ -34,11 +34,13 @@ body {
   container-name: card;
   container-type: inline-size;
   display: grid;
-  gap: 2rem;
-  width: clamp(48ch, 100vw, 68ch);
+  width: clamp(38ch, 100vw, 68ch);
   max-width: 68ch;
+  gap: 2rem;
   font-family: var(--font-body);
   background-color: var(--white);
+  margin: max(8vw, 5rem) auto;
+  border-radius: 1.5rem;
   line-height: 1.5rem;
   color: var(--stone-600);
 
@@ -141,6 +143,7 @@ body {
     table-layout: fixed;
     width: 100%;
     border-collapse: collapse;
+    margin-top: 1rem;
 
 
     tr {
