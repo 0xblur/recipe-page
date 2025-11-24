@@ -8,6 +8,7 @@
   src: url(./assets/fonts/young-serif/YoungSerif-Regular.ttf);
 }
 
+
 :root {
   --white: hsl(0, 0%, 100%);
   --stone-100: hsl(30, 54%, 90%);
@@ -17,6 +18,8 @@
   --brown-800: hsl(14, 45%, 36%);
   --rose-800: hsl(332, 51%, 32%);
   --rose-50: hsl(330, 100%, 98%);
+  --font-body: "Outfit", "Times New Roman";
+  --font-heading: "Young Serif", "Arial";
   font-size: clamp(14px, 2.5vw, 18px);
 }
 
@@ -34,6 +37,17 @@ body {
   font-family: var(--font-body);
   line-height: 1.5rem;
 
+  strong {
+    font-weight: 600;
+  }
+
+  ul li {
+    list-style-type: disc;
+  }
+
+  ol li {
+    list-style-type: decimal;
+  }
 
   .card__text--heading {
     font-family: var(--font-heading);
