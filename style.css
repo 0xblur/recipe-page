@@ -36,8 +36,8 @@ body {
   container-type: inline-size;
   display: grid;
   gap: 2rem;
-  width: clamp(48ch, 100vw, 78ch);
-  max-width: 78ch;
+  width: clamp(48ch, 100vw, 68ch);
+  max-width: 68ch;
   font-family: var(--font-body);
   line-height: 1.5rem;
 
