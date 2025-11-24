@@ -121,4 +121,37 @@ body {
 
   }
 
+  .card__table {
+    text-align: left;
+    table-layout: fixed;
+    width: 100%;
+    border-collapse: collapse;
+
+
+    tr {
+      border-bottom: 1px solid var(--stone-150);
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+
+
+    th,
+    td {
+      padding: 0.75rem 1rem;
+    }
+
+    th {
+      padding-left: 2rem;
+    }
+
+    td {
+      font-weight: 700;
+      color: var(--brown-800);
+    }
+
+
+  }
 }
+
